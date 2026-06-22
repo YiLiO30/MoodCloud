@@ -1,0 +1,46 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Mood Cloud</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="enterScreen" class="enter-screen">
+    <span class="enter-text">Click to Enter</span>
+    </div>
+
+    <div class="main-container">
+        <div class="image-wrapper">
+
+            <img src="image/mood-cloud.jpg" alt="Mood Cloud Background" class="bg-image">
+
+            <div class="box-number" id="boxNumber">NO.?</div>
+
+            <svg class="svg-layer" viewBox="0 0 1774 2365" xmlns="http://www.w3.org/2000/svg">
+            <polygon class="click-shape" data-id="1" data-video="video/box1_video.mp4" data-poster="video/box_poster.jpg" points="647.65 1484.33 771.18 1499.7 791.33 1492.01 808.3 1268.01 685.29 1251.04 664.92 1263.32 647.65 1484.33"></polygon>
+            <polygon class="click-shape" data-id="2" data-video="video/box2_video.mp4" data-poster="video/box_poster.jpg" points="1026.99 1433.59 1100.42 1443.78 1141.53 1459.94 1103.23 1636.67 1033.32 1624.37 988.35 1610.67 1026.99 1433.59"></polygon>
+            <polygon class="click-shape" data-id="3" data-video="video/box3_video.mp4" data-poster="video/box_poster.jpg" points="1207.92 1556.14 1324.84 1568.45 1353.56 1550.81 1353.56 1348.56 1237.82 1334.07 1209.24 1347.35 1207.92 1556.14"></polygon>
+            <polygon class="click-shape" data-id="4" data-video="video/box4_video.mp4" data-poster="video/box_poster.jpg" points="1069.58 1237.92 1123.37 1228.76 1148.92 1240.59 1164.71 1346.46 1110.58 1356.9 1086.54 1348.13 1069.58 1237.92"></polygon>
+            <polygon class="click-shape" data-id="5" data-video="video/box5_video.mp4" data-poster="video/box_poster.jpg" points="876.28 1282.12 900.52 1257.34 948.44 1249.78 987.64 1355.82 962.34 1378.06 914.36 1386.25 876.28 1282.12"></polygon>
+            <polygon class="click-shape" data-id="6" data-video="video/box6_video.mp4" data-poster="video/box_poster.jpg" points="524 1162.15 600.04 1181.51 627.58 1170.93 647.74 1021.45 571.9 998.9 544.76 1009.48 524 1162.15"></polygon>
+            <polygon class="click-shape" data-id="7" data-video="video/box7_video.mp4" data-poster="video/box_poster.jpg" points="791.84 1101.51 819.23 971.48 851.37 959.71 942.34 1010.97 916.08 1134.08 883.1 1148.16 791.84 1101.51"></polygon>
+            <polygon class="click-shape" data-id="8" data-video="video/box8_video.mp4" data-poster="video/box_poster.jpg" points="1130.73 993.48 1096.22 991.6 1071.89 1007.2 1096.01 1089.73 1130.73 1090.77 1154.43 1075.39 1130.73 993.48"></polygon>
+            </svg>
+            
+             <div class="video-overlay" id="videoOverlay">
+        <div class="video-wrapper">
+            <button class="close-btn" id="closeBtn">&times;</button>
+            <video id="player" src="" playsinline webkit-playsinline></video>
+        </div>
+    </div>
+            </div>
+    </div>
+
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
